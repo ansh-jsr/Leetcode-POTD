@@ -105,4 +105,12 @@ It serves as a collection of problems I've solved while continuously improving m
 |  |
 | ------- |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+## Union-Find
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/2076-process-restricted-friend-requests) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
