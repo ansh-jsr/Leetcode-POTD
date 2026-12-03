@@ -25,6 +25,7 @@ It serves as a collection of problems I've solved while continuously improving m
 ## Array
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/1202-smallest-string-with-swaps) |
 | [1352-product-of-the-last-k-numbers](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/1357-apply-discount-every-n-orders) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -59,6 +60,7 @@ It serves as a collection of problems I've solved while continuously improving m
 ## String
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/1202-smallest-string-with-swaps) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
@@ -80,12 +82,14 @@ It serves as a collection of problems I've solved while continuously improving m
 ## Sorting
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/1202-smallest-string-with-swaps) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Hash Table
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/1357-apply-discount-every-n-orders) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Tree
@@ -95,6 +99,7 @@ It serves as a collection of problems I've solved while continuously improving m
 ## Depth-First Search
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/1202-smallest-string-with-swaps) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Design
 |  |
@@ -112,6 +117,7 @@ It serves as a collection of problems I've solved while continuously improving m
 ## Union-Find
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/1202-smallest-string-with-swaps) |
 | [2076-process-restricted-friend-requests](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/2076-process-restricted-friend-requests) |
 ## Graph Theory
 |  |
@@ -145,4 +151,8 @@ It serves as a collection of problems I've solved while continuously improving m
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/1201-ugly-number-iii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/1202-smallest-string-with-swaps) |
 <!---LeetCode Topics End-->
