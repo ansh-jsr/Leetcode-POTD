@@ -30,6 +30,7 @@ It serves as a collection of problems I've solved while continuously improving m
 | [1357-apply-discount-every-n-orders](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/1357-apply-discount-every-n-orders) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2256-minimum-average-difference](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/2256-minimum-average-difference) |
+| [2301-match-substring-after-replacement](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/2301-match-substring-after-replacement) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -64,6 +65,7 @@ It serves as a collection of problems I've solved while continuously improving m
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/1202-smallest-string-with-swaps) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/2301-match-substring-after-replacement) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -97,6 +99,7 @@ It serves as a collection of problems I've solved while continuously improving m
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/1357-apply-discount-every-n-orders) |
+| [2301-match-substring-after-replacement](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/2301-match-substring-after-replacement) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Tree
 |  |
@@ -176,4 +179,8 @@ It serves as a collection of problems I've solved while continuously improving m
 |  |
 | ------- |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/3561-resulting-string-after-adjacent-removals) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
