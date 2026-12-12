@@ -35,6 +35,7 @@ It serves as a collection of problems I've solved while continuously improving m
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3364-minimum-positive-sum-subarray](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/3364-minimum-positive-sum-subarray) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Sliding Window
 |  |
@@ -54,6 +55,7 @@ It serves as a collection of problems I've solved while continuously improving m
 | [1352-product-of-the-last-k-numbers](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3360-stone-removal-game](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/3360-stone-removal-game) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -86,6 +88,7 @@ It serves as a collection of problems I've solved while continuously improving m
 |  |
 | ------- |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Sorting
 |  |
@@ -93,6 +96,7 @@ It serves as a collection of problems I've solved while continuously improving m
 | [1202-smallest-string-with-swaps](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/1202-smallest-string-with-swaps) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/ansh-jsr/Leetcode-POTD/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Hash Table
 |  |
